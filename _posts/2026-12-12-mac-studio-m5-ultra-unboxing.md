@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "한 달 API비 1,766만 원 vs 2,000만 원 맥 스튜디오"
-date: 2026-12-12 10:00:00 +0900
+date: 2026-12-12 04:00:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [맥스튜디오, Mac Studio, M5 Ultra, 개봉기, 로컬LLM, API비용, oMLX, Qwen, Gemma, gpt-oss, 이미지생성]

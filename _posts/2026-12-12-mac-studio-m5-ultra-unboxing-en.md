@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "₩17.66 Million a Month in API Fees vs a ₩20 Million Mac Studio"
-date: 2026-12-12 10:00:00 +0900
+date: 2026-12-12 04:00:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [Mac Studio, M5 Ultra, Unboxing, Local LLM, API Costs, oMLX, Qwen, Gemma, gpt-oss, Image Generation]
@@ -10,8 +10,8 @@ lang: en
 slug: mac-studio-m5-ultra-unboxing
 permalink: /en/:year/:month/:day/:title/
 redirect_from:
-  - /en/2026/12/12/mac-studio-m5-ultra-unboxing-en/
-  - /2026/12/12/mac-studio-m5-ultra-unboxing-en/
+  - /en/2026/12/11/mac-studio-m5-ultra-unboxing-en/
+  - /2026/12/11/mac-studio-m5-ultra-unboxing-en/
 excerpt: "A ₩20 million (about $14,800) M5 Ultra Mac Studio with 256GB arrived. Running the same workload through APIs would cost ₩17.66 million a month, so I bought it. This post covers the unboxing, size and weight against a Mac mini (3.70kg), specs against my MacBook, stats from running three AI models for two hours, and quick impressions of image and video generation."
 image: "/assets/images/posts/mac-studio-m5-ultra-unboxing/hero.jpg"
 ---

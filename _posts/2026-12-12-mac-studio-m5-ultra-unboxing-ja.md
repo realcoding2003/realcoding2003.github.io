@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "月1,766万ウォンのAPI代 vs 2,000万ウォンのMac Studio"
-date: 2026-12-12 10:00:00 +0900
+date: 2026-12-12 04:00:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [Mac Studio, M5 Ultra, 開封レビュー, ローカルLLM, API料金, oMLX, Qwen, Gemma, gpt-oss, 画像生成]
@@ -10,8 +10,8 @@ lang: ja
 slug: mac-studio-m5-ultra-unboxing
 permalink: /ja/:year/:month/:day/:title/
 redirect_from:
-  - /ja/2026/12/12/mac-studio-m5-ultra-unboxing-ja/
-  - /2026/12/12/mac-studio-m5-ultra-unboxing-ja/
+  - /ja/2026/12/11/mac-studio-m5-ultra-unboxing-ja/
+  - /2026/12/11/mac-studio-m5-ultra-unboxing-ja/
 excerpt: "2,000万ウォンのM5 Ultra 256GB搭載Mac Studioが届きました。同じ作業をAPIで回すと月1,766万ウォンかかる計算だったので買いました。開封、Mac miniとのサイズ・重さ比較(3.70kg)、MacBookとのスペック比較、AIモデル3つを2時間動かした統計、画像・動画生成の簡単な感想までまとめています。"
 image: "/assets/images/posts/mac-studio-m5-ultra-unboxing/hero.jpg"
 ---

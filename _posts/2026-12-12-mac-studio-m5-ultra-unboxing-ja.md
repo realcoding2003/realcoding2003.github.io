@@ -290,4 +290,21 @@ Qwen4は、韓国語の回答にときどき漢字が混ざります。
 
 どのモデルがどの仕事に合うのか、数字でまとめてみるつもりです。
 
-<!-- 動画（ロング・ショート）の埋め込みはアップロード後に追加 -->
+## 動画
+
+動画にもまとめました。
+開封から2時間動かした結果まで入っています。
+韓国語ナレーションが基本で、日本語など6言語の吹き替えと字幕もあります。
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/8-LDCEVmzp8?cc_lang_pref=ja&cc_load_policy=1" title="月のAPI費用 1,766万ウォン vs 2,000万ウォンのMac Studio" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+短く見たい方はショート動画でどうぞ。
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/HOZAX64ZK7k?cc_lang_pref=ja&cc_load_policy=1" title="2,000万ウォンのMac Studio、APIなら月1,766万ウォン" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube ロング動画: [月のAPI費用 1,766万ウォン vs 2,000万ウォンのMac Studio](https://www.youtube.com/watch?v=8-LDCEVmzp8)
+- YouTube ショート: [2,000万ウォンのMac Studio、APIなら月1,766万ウォン](https://www.youtube.com/shorts/HOZAX64ZK7k)

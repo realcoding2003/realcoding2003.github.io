@@ -285,4 +285,21 @@ Qwen4는 한국어 답에 한자가 가끔 섞인다.
 
 어떤 모델이 어떤 일에 맞는지 숫자로 정리해 보려고 한다.
 
-<!-- 영상(롱폼·쇼츠) 임베드는 업로드 뒤 추가 -->
+## 영상
+
+영상으로도 정리했다.
+개봉부터 2시간 돌려본 결과까지 담았다.
+한국어 내레이션이 기본이고, 영어·일본어 등 6개 언어 더빙과 자막도 있다.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/8-LDCEVmzp8?cc_lang_pref=ko&cc_load_policy=1" title="한 달 API비 1,766만 원 vs 2,000만 원 맥 스튜디오" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+짧게 보고 싶으면 쇼츠로.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/HOZAX64ZK7k?cc_lang_pref=ko&cc_load_policy=1" title="2,000만 원 맥 스튜디오, API로 돌리면 한 달 1,766만 원" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- 유튜브 롱폼: [한 달 API비 1,766만 원 vs 2,000만 원 맥 스튜디오](https://www.youtube.com/watch?v=8-LDCEVmzp8)
+- 유튜브 쇼츠: [2,000만 원 맥 스튜디오, API로 돌리면 한 달 1,766만 원](https://www.youtube.com/shorts/HOZAX64ZK7k)

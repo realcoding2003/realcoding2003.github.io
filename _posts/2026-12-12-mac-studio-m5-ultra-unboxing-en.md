@@ -290,4 +290,21 @@ Speed, quality, Korean, and how often Chinese characters slip in.
 
 I want to put numbers on which model suits which job.
 
-<!-- Video (long-form and Shorts) embeds will be added after upload -->
+## Video
+
+I put this into a video too.
+It covers everything from the unboxing to the two-hour run.
+The narration is in Korean, with English dubbing and subtitles (plus five more languages).
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/8-LDCEVmzp8?cc_lang_pref=en&cc_load_policy=1" title="₩17.66M a Month in API Costs vs a ₩20M Mac Studio" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+Or watch the short version.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/HOZAX64ZK7k?cc_lang_pref=en&cc_load_policy=1" title="₩20M Mac Studio vs ₩17.66M a Month in API Costs" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube long-form: [₩17.66M a Month in API Costs vs a ₩20M Mac Studio](https://www.youtube.com/watch?v=8-LDCEVmzp8)
+- YouTube Shorts: [₩20M Mac Studio vs ₩17.66M a Month in API Costs](https://www.youtube.com/shorts/HOZAX64ZK7k)

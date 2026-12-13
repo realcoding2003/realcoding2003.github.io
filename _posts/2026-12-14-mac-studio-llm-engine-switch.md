@@ -17,7 +17,7 @@ image: "/assets/images/posts/mac-studio-llm-engine-switch/hero.jpg"
 [1편](/2026/12/11/mac-studio-m5-ultra-unboxing/)에서 처음엔 Ollama로 시작했다고 했다.
 새벽에 맥이 꺼진 사건이 있었다고도 했고.
 
-[2편](/2026/12/13/mac-studio-local-llm-work-comparison/)의 시험은 전부 oMLX라는 엔진으로 돌렸다.
+[2편](/2026/12/13/mac-studio-local-llm-work-comparison/)의 시험은 거의 전부 oMLX라는 엔진으로 돌렸다.
 오늘은 그 사이에 무슨 일이 있었는지 얘기다.
 
 ## 결론부터
@@ -239,6 +239,25 @@ Qwen4만의 문제가 아니었던 거다.
 
 시안은 맥에서 공짜로, 최종만 클라우드로.
 실제로 영화 한 편을 그렇게 만든 얘기다.
+
+## 영상
+
+영상으로도 정리했다.
+새벽 기록과 엔진 6개 결과, 한자 잡는 법을 담았다.
+한국어 내레이션이 기본이고, 영어·일본어·인도네시아어 더빙과 자막도 있다.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/77YbhYYCu54?cc_lang_pref=ko&cc_load_policy=1" title="2,000만 원 맥 스튜디오가 새벽에 꺼졌다" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+짧게 보고 싶으면 쇼츠로.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/xIrMSwJAJpg?cc_lang_pref=ko&cc_load_policy=1" title="2,000만 원 맥 스튜디오가 새벽에 꺼졌다" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- 유튜브 롱폼: [2,000만 원 맥 스튜디오가 새벽에 꺼졌다](https://www.youtube.com/watch?v=77YbhYYCu54)
+- 유튜브 쇼츠: [2,000만 원 맥 스튜디오가 새벽에 꺼졌다](https://www.youtube.com/shorts/xIrMSwJAJpg)
 
 ## 출처
 

@@ -21,7 +21,7 @@ image: "/assets/images/posts/mac-studio-llm-engine-switch/hero.jpg"
 [第1回](/ja/2026/12/11/mac-studio-m5-ultra-unboxing/)で、最初はOllamaで始めたとお話ししました。
 明け方にMacが落ちる事件があったことも。
 
-[第2回](/ja/2026/12/13/mac-studio-local-llm-work-comparison/)のテストは、すべてoMLXというエンジンで回しました。
+[第2回](/ja/2026/12/13/mac-studio-local-llm-work-comparison/)のテストは、ほぼすべてoMLXというエンジンで回しました。
 今日は、その間に何があったのかというお話です。
 
 ## 結論から
@@ -243,6 +243,25 @@ Macで動かすAIエンジンは、まだどれも熟しきっていません。
 
 試作はMacで無料で、仕上げだけクラウドで。
 実際に映画を1本、そうやって作ったお話です。
+
+## 動画
+
+動画でもまとめました。
+明け方の記録と、エンジン6つの結果、漢字の抑え方を収めています。
+韓国語ナレーションが基本で、英語・日本語・インドネシア語の吹き替えと字幕もあります。
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/77YbhYYCu54?cc_lang_pref=ja&cc_load_policy=1" title="2,000万ウォンのMac Studioが明け方に落ちた" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+短く見たい方はショート動画でどうぞ。
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/xIrMSwJAJpg?cc_lang_pref=ja&cc_load_policy=1" title="2,000万ウォンのMac Studioが明け方に落ちた" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube ロング動画: [2,000万ウォンのMac Studioが明け方に落ちた](https://www.youtube.com/watch?v=77YbhYYCu54)
+- YouTube ショート: [2,000万ウォンのMac Studioが明け方に落ちた](https://www.youtube.com/shorts/xIrMSwJAJpg)
 
 ## 出典
 

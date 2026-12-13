@@ -21,7 +21,7 @@ image: "/assets/images/posts/mac-studio-llm-engine-switch/hero.jpg"
 In [part 1](/en/2026/12/11/mac-studio-m5-ultra-unboxing/), I said I started with Ollama.
 I also mentioned an incident where the Mac shut off in the middle of the night.
 
-All the tests in [part 2](/en/2026/12/13/mac-studio-local-llm-work-comparison/) ran on an engine called oMLX.
+Almost all the tests in [part 2](/en/2026/12/13/mac-studio-local-llm-work-comparison/) ran on an engine called oMLX.
 Today is about what happened in between.
 
 ## The short version
@@ -243,6 +243,25 @@ The next post does that properly.
 
 Drafts for free on the Mac, only the final cut in the cloud.
 It's the story of actually making a film that way.
+
+## Video
+
+I also made this into a video.
+It covers the dawn record, all six engines' results and how I caught the Chinese characters.
+The narration is in Korean, with English, Japanese and Indonesian dubs and subtitles.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/77YbhYYCu54?cc_lang_pref=en&cc_load_policy=1" title="My ₩20M Mac Studio Crashed at Dawn. It Was the Engine." style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+Or watch the short version.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/xIrMSwJAJpg?cc_lang_pref=en&cc_load_policy=1" title="My ₩20M Mac Studio Crashed at Dawn" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube long-form: [My ₩20M Mac Studio Crashed at Dawn. It Was the Engine.](https://www.youtube.com/watch?v=77YbhYYCu54)
+- YouTube Shorts: [My ₩20M Mac Studio Crashed at Dawn](https://www.youtube.com/shorts/xIrMSwJAJpg)
 
 ## Sources
 

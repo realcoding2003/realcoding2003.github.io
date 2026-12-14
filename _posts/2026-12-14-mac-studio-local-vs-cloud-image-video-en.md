@@ -241,7 +241,7 @@ So giving up at 4 a.m. that night wasn't the wrong call.
 
 ## Next up
 
-The English, Japanese and Indonesian dubs for this channel's videos have been made on the Mac since the last post.
+The English and Japanese dubs for this channel's videos have been made on the Mac since the last post.
 The next post is about that.
 
 How it differs from cloud voices, and where it gets things wrong.

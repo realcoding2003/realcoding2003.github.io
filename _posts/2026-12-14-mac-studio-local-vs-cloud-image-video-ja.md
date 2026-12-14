@@ -1,17 +1,17 @@
 ---
 layout: post
 title: "2,000万ウォンのMac Studioは、まだ自分の名前を書き間違える"
-date: 2026-12-14 08:00:00 +0900
+date: 2026-12-14 10:33:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [Mac Studio, 画像生成, 動画生成, ローカルAI, Z-Image, Qwen-Image, LTX, LongCat, Seedance, ベンチマーク]
 author: "Kevin Park"
 lang: ja
 slug: mac-studio-local-vs-cloud-image-video
-permalink: /ja/2026/12/15/mac-studio-local-vs-cloud-image-video/
+permalink: /ja/2026/12/14/mac-studio-local-vs-cloud-image-video/
 redirect_from:
-  - /ja/2026/12/15/mac-studio-local-vs-cloud-image-video-ja/
-  - /2026/12/15/mac-studio-local-vs-cloud-image-video-ja/
+  - /ja/2026/12/14/mac-studio-local-vs-cloud-image-video-ja/
+  - /2026/12/14/mac-studio-local-vs-cloud-image-video-ja/
 excerpt: "試作はMacで無料で、仕上げだけクラウドで。映画を1本そうやって作っていて、明け方4時にローカルを諦めたことがありました。同じ課題をローカルモデル3つとクラウドモデル3つに出してみました。画像は1時間に495枚、0ウォン。でもハングルの看板は、ローカルの最高が5つ中3つでした。"
 image: "/assets/images/posts/mac-studio-local-vs-cloud-image-video/hero.jpg"
 ---

@@ -1,17 +1,17 @@
 ---
 layout: post
 title: "My ₩20 Million Mac Studio Still Misspells Its Own Name"
-date: 2026-12-14 08:00:00 +0900
+date: 2026-12-14 10:33:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [Mac Studio, Image Generation, Video Generation, Local AI, Z-Image, Qwen-Image, LTX, LongCat, Seedance, Benchmark]
 author: "Kevin Park"
 lang: en
 slug: mac-studio-local-vs-cloud-image-video
-permalink: /en/2026/12/15/mac-studio-local-vs-cloud-image-video/
+permalink: /en/2026/12/14/mac-studio-local-vs-cloud-image-video/
 redirect_from:
-  - /en/2026/12/15/mac-studio-local-vs-cloud-image-video-en/
-  - /2026/12/15/mac-studio-local-vs-cloud-image-video-en/
+  - /en/2026/12/14/mac-studio-local-vs-cloud-image-video-en/
+  - /2026/12/14/mac-studio-local-vs-cloud-image-video-en/
 excerpt: "Drafts for free on the Mac, only the final cut in the cloud. I tried making a film that way, and at 4 a.m. I gave up on local. So I gave the same problems to 3 local models and 3 cloud models. Images: 495 an hour, for ₩0. But on Korean signs, the best local model got 3 out of 5."
 image: "/assets/images/posts/mac-studio-local-vs-cloud-image-video/hero.jpg"
 ---

@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "2,000만 원 맥 스튜디오는 아직 '맥스튜디도'라고 쓴다"
-date: 2026-12-14 08:00:00 +0900
+date: 2026-12-14 10:33:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [맥스튜디오, Mac Studio, 이미지생성, 영상생성, 로컬AI, Z-Image, Qwen-Image, LTX, LongCat, Seedance, 벤치마크]
 author: "Kevin Park"
 lang: ko
-permalink: /2026/12/15/mac-studio-local-vs-cloud-image-video/
+permalink: /2026/12/14/mac-studio-local-vs-cloud-image-video/
 excerpt: "시안은 맥에서 공짜로, 최종만 클라우드로. 영화 한 편을 그렇게 만들다가 새벽 4시에 로컬을 접었었다. 같은 문제를 로컬 모델 3개와 클라우드 모델 3개에 똑같이 냈다. 이미지는 1시간에 495장, 0원. 근데 한글 간판은 로컬 최고가 5개 중 3개였다."
 image: "/assets/images/posts/mac-studio-local-vs-cloud-image-video/hero.jpg"
 ---

@@ -60,9 +60,10 @@ AI動画は、最初の場面の絵を渡すと、そこから動き出します
 だから、カットごとに最初の場面の絵を1枚ずつ作ることが、そのまま撮影の準備になります。
 
 絵は2回作ります。
-試作はMacで、最終はクラウドで。
+試作はMacで0円、最終はChatGPTのサブスクでGPTの画像を作れば大丈夫です。
+「2080」のときは最終をクラウドでクレジットを払って作りましたが、サブスクでもほぼ同じに出ます(下で比較)。
 
-| | 試作(Mac Studio、0円) | 最終(クラウド) |
+| | 試作(Mac Studio、0円) | 最終(「2080」ではクラウド) |
 |---|---|---|
 | 人物のいないカット | Z-Image Turbo、1枚あたり約10秒 | GPT Image 2.6(high、2K)、1枚2クレジット(約0.17ドル) |
 | 人物が出るカット | Qwen-Image-Editに、人物シートを参考として入れて | 同じモデルに、人物シートと場所の絵を参考として入れて |
@@ -240,6 +241,45 @@ AI動画はこの最初の絵から始まるので、絵コンテがそのまま
 セリフがカットより長ければ、ここでセリフを減らすか、カットを延ばします。
 ここで直せば0円です。
 
+1カットが実際にどう作られたか、分解するとこうなります。
+マイロがエマの頭をなでる3番カットです。
+
+出発点は、カットリストの1行です。
+
+| 番号 | 長さ | 画面 | カメラ | 音 |
+|---|---|---|---|---|
+| 3 | 4秒 | 暖かい室内、マイロがエマの頭をなでる | ミディアムショット | 柔らかい背景音 |
+
+ローカルLLM(gemma4)に、この1行を英語の画像プロンプトに変えてもらいました。
+人物設定の文は、一文字も変えずにそのまま入れるように指示しました。
+出てきたのはこれです。
+
+```text
+A medium shot in a warm, dimly lit indoor setting. Milo: a household robot (not a human). Matte warm light-grey shell, egg-shaped head with two glowing white ring eyes and a small mouth line, dark mechanical neck, grey felt vest with large round dark-grey shoulder caps, a mustard-yellow stitched enough patch on the left shoulder, cream chest plate with a glowing core ring in the center, chunky arms and legs, long legs, robot feet with heels. Milo is gently stroking the hair of Emma: a 7-year-old girl, long wavy medium-brown hair with golden highlights, big brown eyes, rosy cheeks, pale-yellow small-floral pajamas, cream knit cardigan, off-white fuzzy socks. The scene is soft, cozy, and filled with a gentle emotional warmth.
+```
+
+よく見ると、"stitched enough patch"に余計な単語がひとつ紛れ込んでいます(笑)
+そのまま入れてと言っても、LLMはときどきこうなります。
+それでも、絵には影響がありませんでした。
+
+このプロンプトをZ-Image Turboに入れると、絵コンテの絵ができます。1360×768、9ステップです。
+
+動画プロンプトは、同じ1行をLTX用にもう一度変えたものです。
+カメラと動きで一文、続けて"Audio:"で音を一文。それだけを書くように指示しました。
+
+```text
+Medium shot in a warm indoor setting, Milo gently stroking Emma's head. Audio: Soft, soothing background music.
+```
+
+絵コンテの絵を最初の場面にして、このプロンプトと一緒にLTX-2.5に入れると、4秒の動画になります。
+LTXは音も一緒に作ります。
+最後に、ナレーション1行"A moment of warmth in a cold world."をQwen3-TTSで読ませました。3.3秒です。
+
+![3番カット。左はZ-Imageで作った絵コンテの絵、右はその絵から始まったLTX 4秒動画の1場面](/assets/images/posts/local-llm-ai-film/05-animatic-cut3.jpg)
+
+1カットに、画像プロンプト、動画プロンプト、ナレーション1行。
+5カットすべてこうして作りました。
+
 ## クラウドで最終動画を作る
 
 アニマティックまで見て、もう直すところがなければ、そこでクラウドに行きます。
@@ -255,6 +295,34 @@ AI動画はこの最初の絵から始まるので、絵コンテがそのまま
 3. **マルチショットにまとめる** — 時間がなかったので、カット3〜4個を1クリップにまとめました。31カットを11クリップに。クリップごとに「絵kはk+1番目のショットの構図」と書いて、カットごとのスチルを順番に入れると、カットが変わるたびにその構図に切り替わります。
 
 ![「2080」のカットスチルの一部。プロローグから最後のカットまで1枚ずつ](/assets/images/posts/hi-milo-2080/stills.jpg)
+
+実際のクリップをひとつ見てみます。「2080」の最初の場面、クリップC1です。
+3カットを8秒の1クリップにまとめました。
+このクリップに入れたのはスチル3枚だけです。1枚目は開始の絵、残りの2枚は2番・3番ショットの構図です。
+
+![「2080」クリップC1に入れたスチル3枚。左から開始の絵(ショット1)、ショット2の構図、ショット3の構図](/assets/images/posts/local-llm-ai-film/06-2080-c1-stills.jpg)
+
+プロンプトの全文です。
+
+```text
+A three-shot cinematic film sequence with hard cuts between the shots. Photoreal, anamorphic lens look, 35mm film grain, night, heavy snow, a cyberpunk megacity in 2080. Reference image 1 shows the framing of shot 2, reference image 2 shows the framing of shot 3.
+
+Shot 1 (0 to 2.7 seconds): starts on the first frame. Extreme wide high-angle shot; the camera descends very slowly through the falling snow over the neon megacity; small drones glide between the towers and far below the patrol trucks sweep their white scanning beams along the streets.
+
+Hard cut. Shot 2 (2.7 to 5.3 seconds): framed exactly as in reference image 1. Medium static eye-level shot in a dim cramped kitchen. A light grey household robot stands alone at the sink washing a plate under running water. The small ring on its chest glows white and trembles with a faint flicker. Its hands slow down and stop.
+
+Hard cut. Shot 3 (5.3 to 8 seconds): framed exactly as in reference image 2. Close-up. The robot slowly raises its own wet hand in front of its chest and looks at it as if for the first time; water drips from the fingers. Behind the hand the small ring on its chest changes from white to a glowing red for the first time. Its eye rings stay soft white. Slow rack focus from the hand to the red ring.
+
+Audio: no music, no speech, no voices. Shot 1: a low ambient city hum, distant wind, a faint drone whir. Shot 2: running water and clinking dishes that slow and stop, a soft servo whir. Shot 3: a servo whir as the arm lifts, a small joint click as it stops, water drops, then one deep low hum pulse as the ring turns red.
+No on-screen text, no subtitles, no logos.
+```
+
+- 最初の段落 — クリップ全体の話。ショット3つ、ハードカット、画面の質感、参考画像が何番ショットの構図か
+- Shot 1〜3 — 何秒から何秒まで、カメラがどう動き、何が起きるか
+- Audio — 音もショットごとに書きます。音楽と話し声は入れず、水の音と機械の音だけ。ナレーションと音楽はあとで別に乗せるからです
+- 最後の行 — 文字、字幕、ロゴは禁止
+
+Seedance 2.5、1080p、8秒、128クレジットでした。
 
 料金は、絵が1枚2クレジット、動画が1080pで1秒16クレジットです。
 3秒のカット1つが48クレジットで、絵の20倍を超えます。

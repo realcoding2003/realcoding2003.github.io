@@ -56,9 +56,10 @@ AI 영상은 첫 장면 그림을 주면 거기서부터 움직인다.
 그러니까 컷마다 첫 장면 그림을 하나씩 뽑는 게 곧 촬영 준비다.
 
 그림은 두 번 뽑는다.
-시안은 맥에서, 최종은 클라우드에서.
+시안은 맥에서 0원으로, 최종은 ChatGPT 구독으로 GPT 이미지를 뽑으면 된다.
+「2080」 때는 최종을 클라우드에서 크레딧 내고 뽑았는데, 구독으로도 거의 똑같이 나온다(아래에 비교).
 
-| | 시안 (맥 스튜디오, 0원) | 최종 (클라우드) |
+| | 시안 (맥 스튜디오, 0원) | 최종 (「2080」 때는 클라우드) |
 |---|---|---|
 | 사람 없는 컷 | Z-Image Turbo, 장당 약 10초 | GPT Image 2.6 (high, 2K), 장당 2크레딧 (약 230원) |
 | 인물이 나오는 컷 | Qwen-Image-Edit에 인물 시트를 참조로 넣어서 | 같은 모델에 인물 시트·장소 그림을 참조로 넣어서 |
@@ -236,6 +237,45 @@ AI 영상은 이 첫 그림에서 출발하니까 콘티가 곧 영화의 뼈대
 대사가 컷보다 길면 여기서 대사를 줄이거나 컷을 늘린다.
 여기서 고치면 0원이다.
 
+컷 하나가 실제로 어떻게 만들어졌는지 뜯어 보면 이렇다.
+마일로가 에마 머리를 쓰다듬는 3번 컷이다.
+
+출발은 컷 목록 한 줄이다.
+
+| 번호 | 길이 | 화면 | 카메라 | 소리 |
+|---|---|---|---|---|
+| 3 | 4초 | 따뜻한 실내, 마일로가 에마의 머리를 쓰다듬음 | 미디엄 샷 | 부드러운 배경음 |
+
+로컬 LLM(gemma4)에게 이 줄을 영어 그림 프롬프트로 바꾸라고 했다.
+인물 설정 문장은 한 글자도 바꾸지 말고 그대로 넣으라고 했고.
+이렇게 나왔다.
+
+```text
+A medium shot in a warm, dimly lit indoor setting. Milo: a household robot (not a human). Matte warm light-grey shell, egg-shaped head with two glowing white ring eyes and a small mouth line, dark mechanical neck, grey felt vest with large round dark-grey shoulder caps, a mustard-yellow stitched enough patch on the left shoulder, cream chest plate with a glowing core ring in the center, chunky arms and legs, long legs, robot feet with heels. Milo is gently stroking the hair of Emma: a 7-year-old girl, long wavy medium-brown hair with golden highlights, big brown eyes, rosy cheeks, pale-yellow small-floral pajamas, cream knit cardigan, off-white fuzzy socks. The scene is soft, cozy, and filled with a gentle emotional warmth.
+```
+
+잘 보면 "stitched enough patch"에 엉뚱한 단어 하나가 끼어 있다 ㅋㅋ
+그대로 넣으라고 해도 LLM은 가끔 이런다.
+그래도 그림엔 티가 안 났다.
+
+이 프롬프트를 Z-Image Turbo에 넣으면 콘티 그림이 나온다. 1360×768, 9스텝이다.
+
+영상 프롬프트는 같은 줄을 LTX용으로 한 번 더 바꾼 거다.
+카메라랑 움직임 한 문장, 이어서 "Audio:"로 소리 한 문장. 이렇게만 쓰라고 했다.
+
+```text
+Medium shot in a warm indoor setting, Milo gently stroking Emma's head. Audio: Soft, soothing background music.
+```
+
+콘티 그림을 첫 장면으로 주고 이 프롬프트와 같이 LTX-2.5에 넣으면 4초짜리 영상이 나온다.
+LTX는 소리도 같이 만든다.
+마지막으로 내레이션 한 줄 "A moment of warmth in a cold world."를 Qwen3-TTS로 읽혔다. 3.3초.
+
+![3번 컷. 왼쪽은 Z-Image로 뽑은 콘티 그림, 오른쪽은 그 그림에서 출발한 LTX 4초 영상의 한 장면](/assets/images/posts/local-llm-ai-film/05-animatic-cut3.jpg)
+
+컷 하나에 그림 프롬프트, 영상 프롬프트, 내레이션 한 줄.
+다섯 컷 다 이렇게 만들었다.
+
 ## 클라우드로 최종 영상 뽑기
 
 애니매틱까지 보고 더 고칠 게 없으면 그때 클라우드로 간다.
@@ -251,6 +291,34 @@ AI 영상은 이 첫 그림에서 출발하니까 콘티가 곧 영화의 뼈대
 3. **멀티샷으로 묶기** — 시간이 없어서 컷 서너 개를 한 클립으로 묶었다. 31컷을 11클립으로. 클립마다 "그림 k는 k+1번째 샷의 구도"라고 적고 컷별 스틸을 순서대로 넣으면, 컷이 바뀔 때마다 그 구도로 바뀐다.
 
 ![「2080」 컷 스틸 일부. 프롤로그부터 마지막 컷까지 한 장씩](/assets/images/posts/hi-milo-2080/stills.jpg)
+
+실제 클립 하나를 보자. 「2080」 첫 장면, 클립 C1이다.
+컷 세 개를 8초짜리 한 클립으로 묶었다.
+이 클립엔 스틸 세 장만 넣었다. 첫 장은 시작 그림, 나머지 두 장은 2번·3번 샷의 구도다.
+
+![「2080」 클립 C1에 넣은 스틸 세 장. 왼쪽부터 시작 그림(샷 1), 샷 2 구도, 샷 3 구도](/assets/images/posts/local-llm-ai-film/06-2080-c1-stills.jpg)
+
+프롬프트 전문이다.
+
+```text
+A three-shot cinematic film sequence with hard cuts between the shots. Photoreal, anamorphic lens look, 35mm film grain, night, heavy snow, a cyberpunk megacity in 2080. Reference image 1 shows the framing of shot 2, reference image 2 shows the framing of shot 3.
+
+Shot 1 (0 to 2.7 seconds): starts on the first frame. Extreme wide high-angle shot; the camera descends very slowly through the falling snow over the neon megacity; small drones glide between the towers and far below the patrol trucks sweep their white scanning beams along the streets.
+
+Hard cut. Shot 2 (2.7 to 5.3 seconds): framed exactly as in reference image 1. Medium static eye-level shot in a dim cramped kitchen. A light grey household robot stands alone at the sink washing a plate under running water. The small ring on its chest glows white and trembles with a faint flicker. Its hands slow down and stop.
+
+Hard cut. Shot 3 (5.3 to 8 seconds): framed exactly as in reference image 2. Close-up. The robot slowly raises its own wet hand in front of its chest and looks at it as if for the first time; water drips from the fingers. Behind the hand the small ring on its chest changes from white to a glowing red for the first time. Its eye rings stay soft white. Slow rack focus from the hand to the red ring.
+
+Audio: no music, no speech, no voices. Shot 1: a low ambient city hum, distant wind, a faint drone whir. Shot 2: running water and clinking dishes that slow and stop, a soft servo whir. Shot 3: a servo whir as the arm lifts, a small joint click as it stops, water drops, then one deep low hum pulse as the ring turns red.
+No on-screen text, no subtitles, no logos.
+```
+
+- 첫 문단 — 클립 전체 얘기. 샷 셋, 하드 컷, 화면 질감, 참조 그림이 몇 번 샷의 구도인지
+- Shot 1~3 — 몇 초부터 몇 초까지, 카메라가 어떻게 움직이고 무슨 일이 일어나는지
+- Audio — 소리도 샷마다 적는다. 음악과 말소리는 빼고 물소리, 기계 소리만. 내레이션과 음악은 나중에 따로 얹으니까
+- 끝 줄 — 글자, 자막, 로고 금지
+
+Seedance 2.5, 1080p, 8초, 128크레딧이었다.
 
 값은 그림이 장당 2크레딧, 영상이 1080p 1초에 16크레딧이다.
 3초 컷 하나가 48크레딧, 그림의 20배가 넘는다.

@@ -178,6 +178,19 @@ AI가 넣는 글자는 대부분 엉터리 문자라서 보이면 바로 AI 티�
 설정을 다 문장으로 정리해 두면 컷 프롬프트는 이어 붙이기만 하면 된다.
 설정이 곧 프롬프트다.
 
+실제로는 이렇게 생겼다. 「2080」 E1 컷, 에마가 무릎 꿇은 마일로를 안아 주는 장면의 프롬프트다.
+앞에서 ChatGPT 구독으로 다시 뽑아 본 비교 그림 가운데 줄이 이 프롬프트로 뽑은 거다. (끝 한 줄은 이 영화에만 쓰던 지시라 뺐다.)
+
+```text
+Medium two-shot at eye level in the cozy living room corner of reference image 3 (the same room: window seat with the pale yellow blanket, warm amber desk lamp, crayon drawings on the pipes, large neon window with snow outside), in the evening. The girl Emma exactly as in reference image 2 (about 7 years old, long medium brown wavy curly hair with golden highlights, big brown eyes, rosy cheeks), wearing pale yellow floral pajamas and a chunky cream knit cardigan, stands and gives a warm happy hug around the neck to the robot Milo exactly as in reference image 1 (light warm grey matte shells, egg-shaped head with two round lens eyes with thin glowing rings, grey wool felt vest, large dark grey shoulder caps, small mustard-yellow darned patch on its left shoulder, off-white chest plate with one small ring, chunky limbs), who kneels on one knee to her height. Both seen from the side, full figures in frame. The small ring on Milo's chest glows soft white and its eye rings glow soft white. Warm amber lamp light with cyan and violet neon from the window; no red and no green anywhere. Cinematic film still, photoreal, anamorphic lens look, shallow depth of field, 35mm film grain, one single 16:9 frame, not a character sheet, no text, no logos.
+```
+
+- 컷 내용 — 구도(미디엄 투샷, 눈높이)와 동작(목을 끌어안고, 한쪽 무릎을 꿇고)
+- 인물 설정 — 에마·마일로 설정 문장을 그대로. "reference image 1·2"로 시트를 가리킨다
+- 장소 — "reference image 3"(에마의 방 그림) + 장소표 문구
+- 색 규칙 — 호박색 스탠드 + 청록·보라 네온, "no red and no green anywhere"
+- 글자 금지 — "no text, no logos"
+
 ## 콘티 — 일곱 판을 0원에
 
 컷마다 3~4초.

@@ -182,6 +182,19 @@ AIが入れる文字はほとんどでたらめな文字なので、見えると
 設定をすべて文にまとめておけば、カットのプロンプトはつなぎ合わせるだけです。
 設定が、そのままプロンプトです。
 
+実際はこうなります。「2080」のE1カット、ひざをついたマイロをエマが抱きしめる場面のプロンプトです。
+前に出したChatGPTのサブスクの比較画像の真ん中の段は、このプロンプトで作ったものです。(最後の1行は、この映画だけの指示なので省きました。)
+
+```text
+Medium two-shot at eye level in the cozy living room corner of reference image 3 (the same room: window seat with the pale yellow blanket, warm amber desk lamp, crayon drawings on the pipes, large neon window with snow outside), in the evening. The girl Emma exactly as in reference image 2 (about 7 years old, long medium brown wavy curly hair with golden highlights, big brown eyes, rosy cheeks), wearing pale yellow floral pajamas and a chunky cream knit cardigan, stands and gives a warm happy hug around the neck to the robot Milo exactly as in reference image 1 (light warm grey matte shells, egg-shaped head with two round lens eyes with thin glowing rings, grey wool felt vest, large dark grey shoulder caps, small mustard-yellow darned patch on its left shoulder, off-white chest plate with one small ring, chunky limbs), who kneels on one knee to her height. Both seen from the side, full figures in frame. The small ring on Milo's chest glows soft white and its eye rings glow soft white. Warm amber lamp light with cyan and violet neon from the window; no red and no green anywhere. Cinematic film still, photoreal, anamorphic lens look, shallow depth of field, 35mm film grain, one single 16:9 frame, not a character sheet, no text, no logos.
+```
+
+- カットの内容 — 構図(ミディアムのツーショット、目の高さ)と動き(首に抱きつく、片ひざをつく)
+- 人物の設定 — エマとマイロの設定の文をそのまま。"reference image 1·2"でシートを指します
+- 場所 — "reference image 3"(エマの部屋の絵)+ 場所の表の文
+- 色のルール — 琥珀色のスタンド + 青緑・紫のネオン、"no red and no green anywhere"
+- 文字の禁止 — "no text, no logos"
+
 ## 絵コンテ — 7版を0円で
 
 カットごとに3〜4秒です。

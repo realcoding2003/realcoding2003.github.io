@@ -12,11 +12,11 @@ permalink: /en/2026/12/15/local-llm-ai-film/
 redirect_from:
   - /en/2026/12/15/local-llm-ai-film-en/
   - /2026/12/15/local-llm-ai-film-en/
-excerpt: "An AI film goes in the same order as a real one: synopsis, story, locking characters and settings, 3-to-4-second storyboard, dialogue, assembly. On a local Mac Studio I can revise as often as I like, all the way to an animatic with dialogue, for $0, and only the confirmed cuts go to the cloud for the final. My 9-minute film, shot in the cloud from the start, cost about $231 for the previews alone."
+excerpt: "An AI film goes in the same order as a real one: synopsis, story, locking characters and settings, 3-to-4-second storyboard, dialogue, assembly. I write with the Claude subscription I already use; the images and video, which cost credits, I revise on a local Mac Studio as often as I like, all the way to an animatic with dialogue, for $0, and only the confirmed cuts go to the cloud for the final. My 9-minute film, shot in the cloud from the start, cost about $231 for the previews alone."
 image: "/assets/images/posts/local-llm-ai-film/hero.jpg"
 ---
 
-![The six steps of making an AI film — the first five run locally on the Mac Studio for $0, only the last one is in the cloud](/assets/images/posts/local-llm-ai-film/hero.jpg)
+![The six steps of making an AI film — steps 1 and 2 (writing) use the Claude subscription I already have, steps 3 to 5 (image and video drafts) run locally on the Mac Studio for $0, only the last one is in the cloud](/assets/images/posts/local-llm-ai-film/hero.jpg)
 
 I've made two AI films.
 One is the 9-minute 19-second ["Hi, Milo"](/en/2026/12/08/hi-milo/), and the other is the 90-second ["Hi, Milo: 2080"](/en/2026/12/09/hi-milo-2080/).
@@ -28,7 +28,10 @@ Add the stories I threw away and the first attempts, and the discarded work alon
 For the 90-second one, I made everything up to the storyboard on the [Mac Studio](/en/2026/12/11/mac-studio-m5-ultra-unboxing/) for $0, and sent only the confirmed cuts to the cloud for the final.
 
 After making both, a workflow took shape.
-This time I went one step further and redid the writing stage, which I had handed to Claude back then, with a local LLM too.
+The writing (synopsis and dialogue) I do with Claude, which I already subscribe to, so it costs nothing extra.
+What costs money is the credits for generating images and video.
+So those drafts run on the Mac for $0, all the way to the animatic.
+This time, as a bonus, I also checked whether a local LLM can handle the writing stage.
 
 ## An AI Film Follows the Same Order as a Real One
 
@@ -38,22 +41,23 @@ The difference is that AI handles much of each step, so it gets cheaper and fast
 
 | Step | What happens | Where | Actual record from "2080" |
 |---|---|---|---|
-| 1. Synopsis | The story in a few sentences | Local LLM | 3 drafts (Claude wrote it back then) |
-| 2. Story | Acts, scenes, rough seconds | Local LLM | 1 story meeting |
+| 1. Synopsis | The story in a few sentences | Claude (subscription) | 3 drafts |
+| 2. Story | Acts, scenes, rough seconds | Claude (subscription) | 1 story meeting |
 | 3. Locking the settings | Sheets for characters, locations, key props | Local image | 7 rounds of setting sheets |
 | 4. Storyboard | 3 to 4 seconds per cut, a first-frame image | Local image | 7 storyboard rounds, 483 images |
 | 5. Dialogue and animatic | Animate the storyboard and time it with a temporary voice | Local video, local TTS | 30 cuts |
 | 6. Final and assembly | Only the confirmed cuts, in high quality | Cloud | 30 stills + 11 setting images → 12 clips of 1080p video |
 
-Steps 1 through 5 are where you generate a lot and throw a lot away.
-The Mac takes that on for free.
+Steps 1 and 2, the writing, run on my existing Claude subscription, so there's no extra cost.
+What costs money is image and video credits.
+Steps 3 through 5 are where you generate a lot of images and video and throw a lot away, and the Mac takes that on for free.
 
 ## 1 and 2. Synopsis and Story — I Let a Local LLM Try
 
-For "2080," Claude wrote the synopsis, story, and dialogue.
-The local side only did the images and the animatic.
+I normally write with the Claude I already use.
+For "2080," too, Claude wrote the synopsis, story, and dialogue, and the local side only did the images and the animatic.
 
-So this time I gave the writing stage to the local LLM running on the Mac Studio, too.
+Still, I was curious, so this time I gave the writing stage to the local LLM running on the Mac Studio, too.
 The seed was a few lines of "2080" world rules.
 
 - Year 2080, a cyberpunk city where it snows
@@ -230,15 +234,17 @@ For "2080," I did all of it on the Mac for $0.
 
 ## Summary — This Is the Order I Use
 
-1. From a few lines of seed, have the local LLM write the synopsis, story, cut list, and dialogue. A human checks the numbers and the settings.
+1. From a few lines of seed, write the synopsis, story, cut list, and dialogue with the Claude you already use. A human checks the numbers and the settings.
 2. Lock down the characters, locations, and props with setting sentences and sheets. Repeat them as is in every image prompt.
 3. A storyboard with local images, 3 to 4 seconds per cut.
 4. An animatic with local video and local TTS. Measure the dialogue length.
 5. Fix everything here. It's $0 no matter how many rounds.
 6. Only the confirmed cuts go to the cloud in high quality. One action per cut.
 
-A local LLM is fast and free, but it gets numbers and settings wrong.
-So a human confirms, and the mistakes get caught while it's free.
+The writing runs on my Claude subscription, so it costs nothing extra.
+A local LLM can write it in 20 seconds too, but it gets numbers and settings wrong.
+What costs money is image and video credits.
+So the drafts get revised on the Mac for free as many times as needed, and credits go only to the confirmed cuts.
 That's the whole point of this order.
 
 ## Next Post

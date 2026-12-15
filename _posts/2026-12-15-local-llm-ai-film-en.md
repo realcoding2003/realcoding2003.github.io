@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Make an AI Film with a Local LLM — Free Until the Storyboard, Cloud Only at the End"
-date: 2026-12-15 19:20:00 +0900
+date: 2026-12-16 02:18:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [AI Film, Local LLM, Local AI, Mac Studio, Character Consistency, Storyboard, Animatic, Z-Image, LTX, Qwen3-TTS, GPT Image, Seedance, Making-of]
@@ -417,6 +417,25 @@ The next post shows how.
 
 Recording every line myself would be best, but with AI making everything busier, time is precious, so for now the voices are generated.
 Thanks for understanding.
+
+## Video
+
+I also made this into a video.
+It covers making the images, locking the characters and mood, the final cloud video and voices, two real prompts, and highlights from both films.
+The narration is in Korean, with English and Japanese dubs and subtitles.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/tsL7Cdf0LUg?cc_lang_pref=en&cc_load_policy=1" title="How to Make an AI Film with a Local LLM — Free Until the Storyboard, Cloud Only at the End" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+Or watch the short version.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/6DZmhUX7cLg?cc_lang_pref=en&cc_load_policy=1" title="How to Make an AI Film with a Local LLM — Free Until the Storyboard, Cloud Only at the End" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube long-form: [How to Make an AI Film with a Local LLM — Free Until the Storyboard, Cloud Only at the End](https://www.youtube.com/watch?v=tsL7Cdf0LUg)
+- YouTube Shorts: [How to Make an AI Film with a Local LLM — Free Until the Storyboard, Cloud Only at the End](https://www.youtube.com/shorts/6DZmhUX7cLg)
 
 ## Sources
 

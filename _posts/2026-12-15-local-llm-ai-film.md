@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "로컬 LLM으로 AI 영화 만드는 법 — 콘티까지 0원, 마지막만 클라우드"
-date: 2026-12-15 19:20:00 +0900
+date: 2026-12-16 02:18:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [AI영화, 로컬LLM, 로컬AI, 맥스튜디오, Mac Studio, 캐릭터고정, 콘티, 애니매틱, Z-Image, LTX, Qwen3-TTS, GPT Image, Seedance, 제작기]
@@ -413,6 +413,25 @@ AI 덕분에 잠시 영화감독이 되어 봤다.
 
 직접 녹음해서 넣으면 제일 좋겠지만, AI 때문에 더 바빠진 요즘은 시간이 생명이라 어쩔 수 없이 목소리는 자동으로 만들고 있다.
 너그럽게 양해 부탁드린다.
+
+## 영상
+
+영상으로도 정리했다.
+그림 뽑기, 캐릭터·분위기 고정, 클라우드 최종 영상과 목소리, 실제 프롬프트 두 개, 두 영화 주요 장면까지 담았다.
+한국어 내레이션이 기본이고, 영어·일본어 더빙과 자막도 있다.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/tsL7Cdf0LUg?cc_lang_pref=ko&cc_load_policy=1" title="로컬 LLM으로 AI 영화 만드는 법 — 콘티까지 0원, 마지막만 클라우드" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+짧게 보고 싶으면 쇼츠로.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/6DZmhUX7cLg?cc_lang_pref=ko&cc_load_policy=1" title="로컬 LLM으로 AI 영화 만드는 법 — 콘티까지 0원, 마지막만 클라우드" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- 유튜브 롱폼: [로컬 LLM으로 AI 영화 만드는 법 — 콘티까지 0원, 마지막만 클라우드](https://www.youtube.com/watch?v=tsL7Cdf0LUg)
+- 유튜브 쇼츠: [로컬 LLM으로 AI 영화 만드는 법 — 콘티까지 0원, 마지막만 클라우드](https://www.youtube.com/shorts/6DZmhUX7cLg)
 
 ## 출처
 

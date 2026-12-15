@@ -292,7 +292,7 @@ For "2080," I did all of it on the Mac for $0.
 
 Both are on YouTube.
 You can watch the 9-minute "Hi, Milo" at the bottom of its [making-of](/en/2026/12/08/hi-milo/), and the 90-second "2080" at the bottom of its [making-of](/en/2026/12/09/hi-milo-2080/).
-The video in this post is a short cut of the main scenes from the 9-minute film.
+The video for this post ends with short cuts of the main scenes from both films: first the 90-second "2080," then the 9-minute "Hi, Milo."
 
 ## Summary — This Is the Order I Use
 
@@ -307,6 +307,9 @@ The video in this post is a short cut of the main scenes from the 9-minute film.
 What costs money is image and video credits.
 So the drafts get revised on the Mac for free as many times as needed, and credits go only to the confirmed cuts.
 That's the whole point of this order.
+
+Thanks to AI, I got to be a film director for a while.
+It was pretty hard, but a lot of fun.
 
 ## Next Post
 

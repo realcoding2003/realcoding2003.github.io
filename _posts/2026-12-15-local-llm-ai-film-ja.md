@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ローカルLLMでAI映画を作る方法 — 絵コンテまで0円、最後だけクラウド"
-date: 2026-12-15 19:20:00 +0900
+date: 2026-12-16 02:18:00 +0900
 categories: [Development, AI]
 section: ai
 tags: [AI映画, ローカルLLM, ローカルAI, Mac Studio, キャラクター固定, 絵コンテ, アニマティック, Z-Image, LTX, Qwen3-TTS, GPT Image, Seedance, 制作記]
@@ -417,6 +417,25 @@ AIのおかげで、少しだけ映画監督になれました。
 
 自分で録音して入れるのが一番ですが、AIで忙しくなった今は時間が命なので、仕方なく声は自動で作っています。
 どうかご了承ください。
+
+## 動画
+
+動画でもまとめました。
+絵の作り方、キャラクターと雰囲気の固定、クラウドでの最終動画と声、実際のプロンプト2つ、2本の映画の見どころまで収めています。
+韓国語ナレーションが基本で、英語・日本語の吹き替えと字幕もあります。
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/tsL7Cdf0LUg?cc_lang_pref=ja&cc_load_policy=1" title="ローカルLLMでAI映画を作る方法 — 絵コンテまで0円、最後だけクラウド" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+短く見たい方はショート動画でどうぞ。
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/6DZmhUX7cLg?cc_lang_pref=ja&cc_load_policy=1" title="ローカルLLMでAI映画を作る方法 — 絵コンテまで0円、最後だけクラウド" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube ロング動画: [ローカルLLMでAI映画を作る方法 — 絵コンテまで0円、最後だけクラウド](https://www.youtube.com/watch?v=tsL7Cdf0LUg)
+- YouTube ショート: [ローカルLLMでAI映画を作る方法 — 絵コンテまで0円、最後だけクラウド](https://www.youtube.com/shorts/6DZmhUX7cLg)
 
 ## 出典
 

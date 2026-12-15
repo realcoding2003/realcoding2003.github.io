@@ -74,6 +74,24 @@ I generate a lot of drafts and throw a lot away.
 The "2080" setting sheets took seven rounds on the Mac, starting at 6 p.m. and finishing around midnight.
 For the final, I look at the composition settled in the drafts and generate each cut once.
 
+**The final images also work on a ChatGPT subscription.**
+For "2080", I generated the final stills on Higgsfield with credits.
+But GPT images can also be made with the ChatGPT subscription I already pay for. I only realized that after the film was done.
+So I tested it while writing this post.
+I remade three "2080" cuts with the same prompts and the same reference images (character sheets and location images), using image generation in Codex signed in with a ChatGPT subscription.
+
+![Left: the "2080" stills made with GPT Image 2.6 (2K) on Higgsfield. Right: the same prompts and references, remade on a ChatGPT subscription](/assets/images/posts/local-llm-ai-film/gpt-subscription-test.jpg)
+
+| | Higgsfield (GPT Image 2.6, high 2K) | ChatGPT subscription (Codex image generation) |
+|---|---|---|
+| Cost | 2 credits per image (about $0.17) | Within the subscription's usage, 0 credits |
+| Size | 2688×1520 | 1672×941 (size can't be set) |
+| Characters, places, color rules | Reference | Almost unchanged in all three cuts |
+
+Milo's shape, the eye and chest rings, Emma's hair and clothes, the room and the rooftop all came out almost the same. About 1 to 1.5 minutes per image.
+The difference is size. It's a bit smaller than 1080p, so it needs upscaling to be a video's start frame.
+So the 84 credits (about $7) for the "2080" stills could have been saved. The big credit spend is still the video, though.
+
 ## Locking Characters — Sheets and Setting Sentences
 
 An AI image changes the face a little every time you generate.
@@ -301,7 +319,7 @@ The video for this post ends with short cuts of the main scenes from both films:
 3. Lock characters with front, side and back sheets plus a setting sentence. Paste it unchanged into every prompt.
 4. Lock the mood with color rules (rules about what to leave out), a location table, and a ban on lettering.
 5. The storyboard and animatic cost $0 on the Mac, however many rounds. Measure the dialogue length here too.
-6. Only the confirmed cuts go to the cloud. Stills → Seedance 1080p, with the sheets and location images as references. One action per cut.
+6. Only the confirmed cuts go to the cloud. Stills → Seedance 1080p, with the sheets and location images as references. One action per cut. The stills can come from a ChatGPT subscription (at 1672×941).
 7. Voices: temporary on local TTS, final with a separate voice per character and reference audio.
 
 What costs money is image and video credits.
@@ -313,8 +331,11 @@ It was pretty hard, but a lot of fun.
 
 ## Next Post
 
-The English and Japanese dubbing for this channel's videos has been made on the Mac since the last episode.
-The next post is about that.
+The Korean narration on this channel is made on the Mac from my own recorded voice, and the English and Japanese dubs are made on the Mac too.
+The next post shows how.
+
+Recording every line myself would be best, but with AI making everything busier, time is precious, so for now the voices are generated.
+Thanks for understanding.
 
 ## Sources
 
@@ -324,3 +345,4 @@ The next post is about that.
 - Credits: the credit tables in the ["Hi, Milo" making-of](/en/2026/12/08/hi-milo/), the ["Hi, Milo: 2080" making-of](/en/2026/12/09/hi-milo-2080/), and the [local vs. cloud image and video post](/en/2026/12/14/mac-studio-local-vs-cloud-image-video/).
 - Dollar amounts use Higgsfield's top-up list price ($85 per 1,000 credits, December 15, 2026), so 1 credit is about $0.085. I actually paid with subscription credits, so what I spent may differ a little.
 - Every image and video in this post was made with AI models. LTX-2.5 is under the LTX-2 Community License.
+- ChatGPT subscription test: December 15, 2026, Codex image generation signed in with a ChatGPT subscription. The "2080" cuts O2, E1 and G3, one take each, with the original prompts and reference images. Size and time are measured.

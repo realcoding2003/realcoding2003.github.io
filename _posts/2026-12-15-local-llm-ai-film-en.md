@@ -182,6 +182,19 @@ So a cut prompt ends up assembled like this.
 Once all the settings are written out as sentences, a cut prompt is just a matter of pasting them together.
 The settings are the prompt.
 
+Here's what one actually looks like: the prompt for "2080" cut E1, where Emma hugs Milo as he kneels.
+The middle row of the ChatGPT subscription comparison above was generated from this prompt. (I dropped the last line, an instruction used only for this film.)
+
+```text
+Medium two-shot at eye level in the cozy living room corner of reference image 3 (the same room: window seat with the pale yellow blanket, warm amber desk lamp, crayon drawings on the pipes, large neon window with snow outside), in the evening. The girl Emma exactly as in reference image 2 (about 7 years old, long medium brown wavy curly hair with golden highlights, big brown eyes, rosy cheeks), wearing pale yellow floral pajamas and a chunky cream knit cardigan, stands and gives a warm happy hug around the neck to the robot Milo exactly as in reference image 1 (light warm grey matte shells, egg-shaped head with two round lens eyes with thin glowing rings, grey wool felt vest, large dark grey shoulder caps, small mustard-yellow darned patch on its left shoulder, off-white chest plate with one small ring, chunky limbs), who kneels on one knee to her height. Both seen from the side, full figures in frame. The small ring on Milo's chest glows soft white and its eye rings glow soft white. Warm amber lamp light with cyan and violet neon from the window; no red and no green anywhere. Cinematic film still, photoreal, anamorphic lens look, shallow depth of field, 35mm film grain, one single 16:9 frame, not a character sheet, no text, no logos.
+```
+
+- Cut content — the framing (medium two-shot, eye level) and the action (a hug around the neck, kneeling on one knee)
+- Character setting — Emma's and Milo's setting sentences, unchanged. "reference image 1·2" point to the sheets
+- Location — "reference image 3" (the image of Emma's room) plus the wording from the location table
+- Color rules — an amber desk lamp plus cyan and violet neon, "no red and no green anywhere"
+- No lettering — "no text, no logos"
+
 ## Storyboard — Seven Rounds for $0
 
 3 to 4 seconds per cut.

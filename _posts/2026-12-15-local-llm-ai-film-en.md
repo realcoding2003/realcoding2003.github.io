@@ -60,9 +60,10 @@ AI video starts moving from the first-frame image you give it.
 So generating one first-frame image per cut is the actual preparation for shooting.
 
 I generate each image twice.
-The draft on the Mac, the final in the cloud.
+Drafts on the Mac for $0, finals as GPT images on a ChatGPT subscription.
+For "2080" I made the finals in the cloud and paid credits, but the subscription gives almost the same result (comparison below).
 
-| | Draft (Mac Studio, $0) | Final (cloud) |
+| | Draft (Mac Studio, $0) | Final (cloud, as used for "2080") |
 |---|---|---|
 | Cuts without people | Z-Image Turbo, about 10 seconds per image | GPT Image 2.6 (high, 2K), 2 credits per image (about $0.17) |
 | Cuts with characters | Qwen-Image-Edit with the character sheet as a reference | The same model, with the character sheet and location image as references |
@@ -240,6 +241,45 @@ All of them fit inside a 4-second cut.
 If a line is longer than its cut, you shorten the line or lengthen the cut right here.
 Fixing it here costs $0.
 
+Here's how one cut was actually made.
+It's cut 3, where Milo strokes Emma's hair.
+
+It starts from one line of the cut list.
+
+| No. | Length | Picture | Camera | Sound |
+|---|---|---|---|---|
+| 3 | 4 s | Warm interior, Milo strokes Emma's hair | Medium shot | Soft background sound |
+
+I asked the local LLM (gemma4) to turn that line into an English image prompt.
+I also told it to paste the character sentences in without changing a single letter.
+This is what came out.
+
+```text
+A medium shot in a warm, dimly lit indoor setting. Milo: a household robot (not a human). Matte warm light-grey shell, egg-shaped head with two glowing white ring eyes and a small mouth line, dark mechanical neck, grey felt vest with large round dark-grey shoulder caps, a mustard-yellow stitched enough patch on the left shoulder, cream chest plate with a glowing core ring in the center, chunky arms and legs, long legs, robot feet with heels. Milo is gently stroking the hair of Emma: a 7-year-old girl, long wavy medium-brown hair with golden highlights, big brown eyes, rosy cheeks, pale-yellow small-floral pajamas, cream knit cardigan, off-white fuzzy socks. The scene is soft, cozy, and filled with a gentle emotional warmth.
+```
+
+Look closely and there's a stray word in "stitched enough patch" lol.
+Even when you tell it to copy verbatim, an LLM does this sometimes.
+It didn't show up in the picture, though.
+
+Feed this prompt to Z-Image Turbo and you get the storyboard frame. 1360×768, 9 steps.
+
+The video prompt is the same line converted once more, this time for LTX.
+One sentence for camera and motion, then one sentence of sound after "Audio:". That's all I asked for.
+
+```text
+Medium shot in a warm indoor setting, Milo gently stroking Emma's head. Audio: Soft, soothing background music.
+```
+
+Give LTX-2.5 the storyboard frame as the first frame along with this prompt, and you get a 4-second clip.
+LTX makes the sound too.
+Last, I had Qwen3-TTS read one narration line, "A moment of warmth in a cold world." 3.3 seconds.
+
+![Cut 3. Left: the storyboard frame from Z-Image. Right: a frame from the 4-second LTX clip that started from it](/assets/images/posts/local-llm-ai-film/05-animatic-cut3.jpg)
+
+One cut = an image prompt, a video prompt, and one narration line.
+All five cuts were made this way.
+
 ## Generating the Final Video in the Cloud
 
 Once I've watched the animatic and there's nothing left to fix, that's when I go to the cloud.
@@ -255,6 +295,34 @@ The order is this.
 3. **Bundling into multi-shot clips** — I was short on time, so I bundled three or four cuts into one clip: 31 cuts into 11 clips. In each clip I write "image k is the composition of shot k+1" and feed in the per-cut stills in order, and every time the cut changes, it switches to that composition.
 
 ![Some of the "2080" cut stills, one each from the prologue to the last cut](/assets/images/posts/hi-milo-2080/stills.jpg)
+
+Let's look at one real clip: the opening of "2080," clip C1.
+Three cuts bundled into one 8-second clip.
+This clip got only three stills: the first as the start frame, the other two as the framing for shots 2 and 3.
+
+![The three stills fed into "2080" clip C1. From left: start frame (shot 1), framing for shot 2, framing for shot 3](/assets/images/posts/local-llm-ai-film/06-2080-c1-stills.jpg)
+
+Here's the full prompt.
+
+```text
+A three-shot cinematic film sequence with hard cuts between the shots. Photoreal, anamorphic lens look, 35mm film grain, night, heavy snow, a cyberpunk megacity in 2080. Reference image 1 shows the framing of shot 2, reference image 2 shows the framing of shot 3.
+
+Shot 1 (0 to 2.7 seconds): starts on the first frame. Extreme wide high-angle shot; the camera descends very slowly through the falling snow over the neon megacity; small drones glide between the towers and far below the patrol trucks sweep their white scanning beams along the streets.
+
+Hard cut. Shot 2 (2.7 to 5.3 seconds): framed exactly as in reference image 1. Medium static eye-level shot in a dim cramped kitchen. A light grey household robot stands alone at the sink washing a plate under running water. The small ring on its chest glows white and trembles with a faint flicker. Its hands slow down and stop.
+
+Hard cut. Shot 3 (5.3 to 8 seconds): framed exactly as in reference image 2. Close-up. The robot slowly raises its own wet hand in front of its chest and looks at it as if for the first time; water drips from the fingers. Behind the hand the small ring on its chest changes from white to a glowing red for the first time. Its eye rings stay soft white. Slow rack focus from the hand to the red ring.
+
+Audio: no music, no speech, no voices. Shot 1: a low ambient city hum, distant wind, a faint drone whir. Shot 2: running water and clinking dishes that slow and stop, a soft servo whir. Shot 3: a servo whir as the arm lifts, a small joint click as it stops, water drops, then one deep low hum pulse as the ring turns red.
+No on-screen text, no subtitles, no logos.
+```
+
+- First paragraph — the whole clip: three shots, hard cuts, the look, and which reference image is the framing for which shot
+- Shots 1–3 — the time range, how the camera moves, and what happens
+- Audio — sound is written per shot too. No music, no speech, just water and machine sounds. Narration and music go on later, separately
+- Last line — no text, no subtitles, no logos
+
+Seedance 2.5, 1080p, 8 seconds, 128 credits.
 
 An image costs 2 credits, and video costs 16 credits per second at 1080p.
 A single 3-second cut is 48 credits, more than 20 times an image.

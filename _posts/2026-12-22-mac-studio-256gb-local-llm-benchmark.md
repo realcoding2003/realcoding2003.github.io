@@ -19,7 +19,7 @@ image: "/assets/images/posts/mac-studio-256gb-local-llm-benchmark/hero.jpg"
 
 "더 큰 모델로는 안 해 봐요?"
 
-256GB짜리 맥인데 30~60GB짜리만 돌린 거다.
+256GB짜리 맥인데 제일 큰 게 63GB짜리였다.
 맞는 말이다.
 
 그래서 이번엔 메모리에 들어가는 제일 센 놈들로 다시 했다.

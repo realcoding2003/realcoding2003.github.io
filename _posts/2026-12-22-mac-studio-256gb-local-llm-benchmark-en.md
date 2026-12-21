@@ -23,7 +23,7 @@ A few comments came in.
 
 "Why not try bigger models?"
 
-This is a 256GB Mac, and I only ran models in the 30 to 60GB range.
+This is a 256GB Mac, and the biggest model I ran was 63GB.
 Fair point.
 
 So this time I went again with the strongest models that fit in memory.

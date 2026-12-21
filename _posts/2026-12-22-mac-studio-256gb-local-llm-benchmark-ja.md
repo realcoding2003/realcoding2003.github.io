@@ -23,7 +23,7 @@ image: "/assets/images/posts/mac-studio-256gb-local-llm-benchmark/hero.jpg"
 
 「もっと大きいモデルではやらないんですか?」
 
-256GBのMacなのに、動かしたのは30〜60GBのモデルだけ。
+256GBのMacなのに、いちばん大きいモデルでも63GBでした。
 たしかにその通りです。
 
 そこで今回は、メモリに載る一番強いモデルたちで、もう一度やりました。

@@ -56,6 +56,7 @@ I graded more than 17,000 answers.
 
 The five new models all beat Sonnet (87.5), the part 2 winner.
 GLM 5.3 Flash is only 0.3 points ahead, so that's effectively a tie.
+On this work test alone, the top local models running on a single Mac are now Claude Sonnet 5.5 class.
 
 First place goes to Mistral 5 Flash.
 It scored 95 on quotes, where every local model collapsed in part 2.

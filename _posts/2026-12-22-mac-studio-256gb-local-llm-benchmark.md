@@ -52,6 +52,7 @@ image: "/assets/images/posts/mac-studio-256gb-local-llm-benchmark/hero.jpg"
 
 새로 넣은 모델 5개가 2편 1등이던 Sonnet(87.5)보다 높았다.
 GLM 5.3 Flash는 0.3점 차이라 사실상 동률이고.
+업무 시험만 놓고 보면, 맥 한 대에서 도는 로컬 상위 모델이 Claude Sonnet 5.5급이 된 거다.
 
 1등은 Mistral 5 Flash.
 2편에서 모든 로컬 모델이 무너졌던 견적에서 95점을 냈다.

@@ -385,4 +385,15 @@ To see whether the synthetic test scores hold up in practice.
 
 ## Video
 
-<!-- 영상 공개 뒤 롱폼·쇼츠 임베드 -->
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/ikwaDVQD2FE?cc_lang_pref=en&cc_load_policy=1" title="Latest Local AI Muse & Mistral: Beyond Sonnet Now? | Mac Studio 256GB, 13 Local LLMs, Business Test" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+For a quick version, here is the Short.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/3JuHlTXZvDs?cc_lang_pref=en&cc_load_policy=1" title="Latest Local AI Muse & Mistral: Beyond Sonnet Now? | Mac Studio 256GB, 13 Local LLMs, Business Test" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube long-form: [Latest Local AI Muse & Mistral: Beyond Sonnet Now? | Mac Studio 256GB, 13 Local LLMs, Business Test](https://www.youtube.com/watch?v=ikwaDVQD2FE)
+- YouTube Short: [Latest Local AI Muse & Mistral: Beyond Sonnet Now? | Mac Studio 256GB, 13 Local LLMs, Business Test](https://www.youtube.com/shorts/3JuHlTXZvDs)

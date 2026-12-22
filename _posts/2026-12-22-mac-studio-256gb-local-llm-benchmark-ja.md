@@ -385,4 +385,15 @@ Flashはスコアは1位ですが、192GBを1つで使います。
 
 ## 動画
 
-<!-- 영상 공개 뒤 롱폼·쇼츠 임베드 -->
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/ikwaDVQD2FE?cc_lang_pref=ja&cc_load_policy=1" title="最新ローカルAI Muse・Mistral、ついにSonnet超え？| Mac Studio 256GB ローカルLLM 13種 業務テスト比較" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+短く見たい方はショートでどうぞ。
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/3JuHlTXZvDs?cc_lang_pref=ja&cc_load_policy=1" title="最新ローカルAI Muse・Mistral、ついにSonnet超え？| Mac Studio 256GB ローカルLLM 13種 業務テスト比較" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- YouTube 長尺: [最新ローカルAI Muse・Mistral、ついにSonnet超え？| Mac Studio 256GB ローカルLLM 13種 業務テスト比較](https://www.youtube.com/watch?v=ikwaDVQD2FE)
+- YouTube ショート: [最新ローカルAI Muse・Mistral、ついにSonnet超え？| Mac Studio 256GB ローカルLLM 13種 業務テスト比較](https://www.youtube.com/shorts/3JuHlTXZvDs)

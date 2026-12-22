@@ -379,4 +379,15 @@ Flash는 점수 1등이지만 192GB를 혼자 쓴다.
 
 ## 영상
 
-<!-- 영상 공개 뒤 롱폼·쇼츠 임베드 -->
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/ikwaDVQD2FE?cc_lang_pref=ko&cc_load_policy=1" title="최신 로컬 AI Muse, Mistral 이제는 소넷을 넘어서나? | 맥 스튜디오 256GB 로컬 LLM 13종 업무시험 비교분석" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+짧게 보고 싶으면 쇼츠로.
+
+<div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/3JuHlTXZvDs?cc_lang_pref=ko&cc_load_policy=1" title="최신 로컬 AI Muse, Mistral 이제는 소넷을 넘어서나? | 맥 스튜디오 256GB 로컬 LLM 13종 업무시험 비교분석" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
+
+- 유튜브 롱폼: [최신 로컬 AI Muse, Mistral 이제는 소넷을 넘어서나? | 맥 스튜디오 256GB 로컬 LLM 13종 업무시험 비교분석](https://www.youtube.com/watch?v=ikwaDVQD2FE)
+- 유튜브 쇼츠: [최신 로컬 AI Muse, Mistral 이제는 소넷을 넘어서나? | 맥 스튜디오 256GB 로컬 LLM 13종 업무시험 비교분석](https://www.youtube.com/shorts/3JuHlTXZvDs)

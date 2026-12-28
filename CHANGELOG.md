@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- 글 본문 표가 좁은 화면에서 한 글자씩 쪼개지던 문제 — 칸은 단어 단위로만 줄을 바꾸고 넘치면 표가 옆으로 스크롤, 숫자와 단위(35 g)는 붙여 둠. 일본어 표·제목은 빌드 때 구절 경계에 넣은 `<wbr>`에서만 줄바꿈 (reader)
 - 글·목록·404 화면이 OS 설정에 따라 밝은 테마로 바뀌던 문제 — 모든 화면을 어두운 테마로 고정(테마 전환 버튼 숨김, 저장된 밝은 테마 무시), 주소창 색(theme-color) #0C1130 하나로 통일 (reader)
 - 영어·일본어 홈 첫 화면 제목 글꼴 교체 밀림(제목 글꼴 미리 받기 + optional) (header)
 - 미리보기(dev) 서버에서 WebP 변형 이미지가 404로 깨져 보이던 문제 (reader)

@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve, sep } from 'node:path';
 import { imageSize } from 'image-size';
+import { lineBreaks } from './line-breaks.mjs';
 import { responsiveImage } from './responsive-images.mjs';
 const dimensions = new Map<string, { width: number; height: number } | null>();
 export function imageDimensions(src: string) {
@@ -23,7 +24,7 @@ function setAttribute(tag: string, name: string, value: string): string {
   const re = new RegExp('\\s' + name + '(?:\\s*=\\s*(?:"[^"]*"|\'[^\']*\'|[^\\s>]+))?', 'i');
   return re.test(tag) ? tag.replace(re, ` ${name}="${value}"`) : tag.replace(/\s*\/?>$/, end => ` ${name}="${value}"${end}`);
 }
-export async function enhanceHtml(html: string): Promise<string> {
+export async function enhanceHtml(html: string, lang?: string): Promise<string> {
   const firstH2 = html.search(/<h2\b/i);
   let lead = false;
   const replacements = await Promise.all([...html.matchAll(/<(img|iframe)\b[^>]*>/gi)].map(async match => {
@@ -56,5 +57,5 @@ export async function enhanceHtml(html: string): Promise<string> {
     return tag;
   }));
   let index = 0;
-  return html.replace(/<(img|iframe)\b[^>]*>/gi, () => replacements[index++]);
+  return lineBreaks(html.replace(/<(img|iframe)\b[^>]*>/gi, () => replacements[index++]), lang);
 }

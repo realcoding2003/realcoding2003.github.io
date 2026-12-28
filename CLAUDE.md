@@ -27,6 +27,7 @@ npx astro check      # 타입 검사
 - 화면: `src/layouts/`(Document·Post·Portal·Listing), `src/components/`(공통 머리·바닥, `portal/` 포털 화면), 스타일 `src/styles/`(tokens·global·reader·portal), 클라이언트 스크립트 `src/scripts/`.
 - 정적 파일: `assets/`(이미지·파비콘·영상 `assets/video/portal/`), `CNAME`·`ads.txt`·`robots.txt` — `scripts/sync-public.mjs`가 빌드 전에 `public/`으로 복사(`public/`은 생성물, 커밋 안 함).
 - 본문 Liquid(`{{ site.url }}`, `{% raw %}`)는 liquidjs로 Jekyll과 같게 처리된다.
+- 표·일본어 제목 줄바꿈은 공통 처리(`src/lib/line-breaks.mjs` + `reader.css`): 글에서 표를 `<div style=…>`로 감싸거나 「35 g」에 `&nbsp;`를 넣지 않는다. 폭이 모자라면 표가 옆으로 스크롤된다.
 - 글 페이지: 밝은/어두운 테마, 목차, 코드 복사, 이미지 확대, mermaid(코드 블록이 보일 때만 로드), 댓글(Utterances, 화면 근처에서 로드), GA4. 포털 화면(홈 등)은 어두운 테마 고정, 홈만 스크롤 영화·Lenis.
 - 검증 도구 `tools/parity/`: 운영 사이트와 주소·hreflang·본문 지표 전수 비교(`baseline.py`·`compare.py`), dist 점검, JS 예산, 브라우저 점검(Playwright, 실제 Chrome).
 

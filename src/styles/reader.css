@@ -26,6 +26,8 @@
 .post-content h3,.page-prose h3 { font-size: 1.25rem; margin: 1.75rem 0 .65rem; }
 .post-content h4,.page-prose h4 { font-size: 1.0625rem; }
 .post-content :is(h1,h2,h3,h4),.page-prose :is(h1,h2,h3,h4) { /* Added to html scroll-padding: header + 1.5rem, not two header heights. */ scroll-margin-top: .5rem; }
+/* 일본어 제목도 같은 <wbr>에서만 줄을 바꾼다. 한 구절이 줄보다 길 때만 anywhere가 자른다. */
+.reader-head:lang(ja) h1,.post-content:lang(ja) :is(h1,h2,h3,h4) { word-break: keep-all; }
 .post-content img { display: block; max-width: 100%; height: auto; margin: 1.25rem auto; border-radius: 0; }
 .post-content :is(picture,video,iframe,table,pre) { min-width: 0; max-width: 100%; }
 .post-content picture { display: block; }
@@ -37,6 +39,9 @@
 .post-content blockquote,.page-prose blockquote { margin: 1.25rem 0; padding-left: 1.25rem; border-left: 3px solid var(--rule); color: var(--fg-muted); }
 .post-content table,.page-prose table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; margin-block: 1.25rem; }
 .post-content th,.post-content td,.page-prose th,.page-prose td { border: 1px solid var(--rule); padding: .5rem .75rem; }
+/* 칸에는 위 overflow-wrap: anywhere를 물려주지 않는다. 물려주면 칸이 한 글자 폭까지 줄어 표 스크롤 대신 글자가 쪼개진다.
+   일본어 긴 칸은 src/lib/line-breaks.mjs가 넣은 <wbr>에서 줄이 바뀐다. */
+.post-content :is(th,td),.page-prose :is(th,td),.post-content :is(th,td) code,.page-prose :is(th,td) code { word-break: keep-all; overflow-wrap: normal; }
 .post-content th { font-weight: 700; }
 .post-content ul,.post-content ol,.page-prose ul,.page-prose ol { padding-left: 1.5em; }
 .post-content li,.page-prose li { margin-block: .35em; }

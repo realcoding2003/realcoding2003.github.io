@@ -1,0 +1,11 @@
+id: "2026-12-29_cmykw-kingfisher-h3c"
+date: "2026-12-29"
+title: {"ko": "필라멘트 다섯 개로 뽑은 CMYKW 물총새", "en": "A CMYKW Kingfisher Printed With Five Filaments", "ja": "フィラメント5本のCMYKWカワセミ"}
+summary: {"ko": "다섯 색을 얇게 겹쳐 섞은 색 29가지. 새는 35 g, 프라임타워는 244 g.", "en": "Five filaments layered into 29 mixed colors. The bird is 35 g, the prime tower 244 g.", "ja": "5色を薄く重ねて29色に。鳥は35 g、プライムタワーは244 g。"}
+posts: ["cmykw-kingfisher-h3c"]
+image: {"src": "/assets/images/posts/cmykw-kingfisher-h3c/card.jpg", "alt": {"ko": "손에 든 파랑·주황 물총새 출력물", "en": "Blue and orange 3D-printed kingfisher held in hand", "ja": "手に持った青とオレンジのカワセミのプリント"}}
+printers: ["H3C"]
+material: "PLA Palette CMYKW · PETG"
+time: "~29h 57m"
+filament: "~286 g"
+shorts: {"id": "OHzRPBvn-Sk", "seconds": 19}
